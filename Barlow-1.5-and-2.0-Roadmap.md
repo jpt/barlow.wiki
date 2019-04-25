@@ -1,0 +1,40 @@
+As of 4/24/2019, Barlow has a number of improvements that I have not yet commit.
+
+I believe the right way to go about merging these changes into Barlow is via two separate milestones: 1.5 and 2.0
+
+# Barlow 1.5 
+
+- New, more legible numerals
+- New spacing (iKern)
+- New kerning (iKern)
+- Better Spanish legibility
+- Better Norwegian legibility
+- Improved contrast
+- Improved italic angle
+- Improved Windows support
+- Generally improved metadata/mastering
+- Major glyph changes to "a," "s," "S," "Q," "E," "F"
+- Minor glyph improvements to many others
+- Bitcoin glyph
+- Improved diacritic legibility
+
+Before 1.5 can be complete, I need to address these issues:
+
+- Improve italics (some kinks)
+- Improve SemiCondensed (current working file with above improvement has kinks)
+- Improve variable font
+
+# Barlow 2.0
+
+For 2.0, I would like to add a new Extended width, which I have already completed, but requires more QA. 
+
+In addition:
+
+- Add Semi Extended width
+- Real italics
+
+# Barlow 2.5?
+
+- Add Cyrillic support.
+
+This could be in 2.0 if there is funding. 
