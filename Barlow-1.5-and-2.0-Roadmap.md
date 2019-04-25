@@ -4,6 +4,8 @@ I believe the right way to go about merging these changes into Barlow is via two
 
 # Barlow 1.5 
 
+The following work is complete:
+
 - New, more legible numerals
 - New spacing (iKern)
 - New kerning (iKern)
@@ -18,11 +20,13 @@ I believe the right way to go about merging these changes into Barlow is via two
 - Bitcoin glyph
 - Improved diacritic legibility
 
-Before 1.5 can be complete, I need to address these issues:
+Before 1.5 can be truly complete, I need to address these issues:
 
 - Improve italics (some kinks)
 - Improve SemiCondensed (current working file with above improvement has kinks)
 - Improve variable font
+
+I want to finish 1.5 by EOY 2019, hopefully sooner.
 
 # Barlow 2.0
 
@@ -31,10 +35,5 @@ For 2.0, I would like to add a new Extended width, which I have already complete
 In addition:
 
 - Add Semi Extended width
-- Real italics
-
-# Barlow 2.5?
-
-- Add Cyrillic support.
-
-This could be in 2.0 if there is funding. 
+- Add real italics (could come in 1.5)
+- Add Cyrillic support
