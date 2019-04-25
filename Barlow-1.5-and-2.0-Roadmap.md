@@ -15,7 +15,7 @@ The following work is complete:
 - Improved italic angle
 - Improved Windows support
 - Generally improved metadata/mastering
-- Major glyph changes to "a," "s," "S," "Q," "E," "F"
+- Major glyph changes to "a," "s," "S," "Q," "E," "F," "M"
 - Minor glyph improvements to many others
 - Bitcoin glyph
 - Improved diacritic legibility
