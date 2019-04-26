@@ -23,7 +23,7 @@ The following work is complete:
 Before 1.5 can be truly complete, I need to address these issues:
 
 - Improve italics (some kinks)
-- Improve SemiCondensed (current working file with above improvement has kinks)
+- Improve SemiCondensed (current working file with above improvement has kinks and other interpolation oddities)
 - Improve variable font
 
 I want to finish 1.5 by EOY 2019, hopefully sooner.
