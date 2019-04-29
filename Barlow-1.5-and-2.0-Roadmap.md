@@ -38,6 +38,6 @@ For 2.0, I would like to add a new Extended width, which I have already complete
 
 In addition:
 
-- Add Semi Extended width
+- Add Semi Extended width 
 - Add real italics (could come in 1.5)
 - Add Cyrillic support (2.5? I really want this)
