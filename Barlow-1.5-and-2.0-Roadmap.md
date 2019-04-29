@@ -36,4 +36,4 @@ In addition:
 
 - Add Semi Extended width
 - Add real italics (could come in 1.5)
-- Add Cyrillic support
+- Add Cyrillic support (2.5? I really want this)
