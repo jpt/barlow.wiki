@@ -21,7 +21,7 @@ The following work is complete:
 
 Changes to evaluate that deviate a bit from current glyphs and will need consensus:
 
--  Major glyph changes to "a," "s," "S," "Q," "E," "F," "M"
+-  Major glyph changes to "a," "s," "S," "o" "O", "D," "G," "C," "Q," "E," "F," "M"
 
 
 Before 1.5 can be truly complete, I need to address these issues:
