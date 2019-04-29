@@ -15,10 +15,14 @@ The following work is complete:
 - Improved italic angle
 - Improved Windows support
 - Generally improved metadata/mastering
-- Major glyph changes to "a," "s," "S," "Q," "E," "F," "M"
 - Minor glyph improvements to many others
 - Bitcoin glyph
 - Improved diacritic legibility
+
+Changes to evaluate that deviate a bit from current glyphs and will need consensus:
+
+-  Major glyph changes to "a," "s," "S," "Q," "E," "F," "M"
+
 
 Before 1.5 can be truly complete, I need to address these issues:
 
