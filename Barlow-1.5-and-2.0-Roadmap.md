@@ -11,18 +11,20 @@ The following work is complete:
 - New kerning (iKern)
 - Better Spanish legibility
 - Better Norwegian legibility
-- Improved contrast
-- Improved italic angle
 - Improved Windows support
 - Generally improved metadata/mastering
+
+In progress:
+
+- Improved contrast
+- Improved italic angle
 - Minor glyph improvements to many others
 - Bitcoin glyph
 - Improved diacritic legibility
 
-Changes to evaluate that deviate a bit from current glyphs and will need consensus:
+Changes that I have made that are _ major gylph changes_, and will need consensus:
 
--  Major glyph changes to "a," "s," "S," "o" "O", "D," "G," "C," "Q," "E," "F," "M"
-
+-   "a," "s," "S," "o" "O", "D," "G," "C," "Q," "E," "F," "M"
 
 Before 1.5 can be truly complete, I need to address these issues:
 
@@ -41,3 +43,5 @@ In addition:
 - Add Semi Extended width 
 - Add real italics (could come in 1.5)
 - Add Cyrillic support (2.5? I really want this)
+
+
