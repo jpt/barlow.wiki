@@ -7,10 +7,10 @@ I believe the right way to go about merging these changes into Barlow is via two
 The following work is complete but needs to be merged in:
 
 - New, more legible numerals
-- ~New spacing (iKern)~
-- ~New kerning (iKern)~
-- ~Better Spanish legibility~
-- ~Better Norwegian legibility~
+- ~New spacing (iKern)~ (completed and merged in 1.422 07/02/19)
+- ~New kerning (iKern)~ (completed and merged in 1.422 07/02/19)
+- ~Better Spanish legibility~ (completed and merged in 1.422 07/02/19)
+- ~Better Norwegian legibility~ (completed and merged in 1.422 07/02/19)
 - Improved Windows support (partial - 07/02/19)
 - Generally improved metadata/mastering
 
