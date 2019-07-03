@@ -4,14 +4,14 @@ I believe the right way to go about merging these changes into Barlow is via two
 
 # Barlow 1.5 
 
-The following work is complete:
+The following work is complete but needs to be merged in:
 
 - New, more legible numerals
-- New spacing (iKern)
-- New kerning (iKern)
-- Better Spanish legibility
-- Better Norwegian legibility
-- Improved Windows support
+- ~New spacing (iKern)~
+- ~New kerning (iKern)~
+- ~Better Spanish legibility~
+- ~Better Norwegian legibility~
+- Improved Windows support (partial - 07/02/19)
 - Generally improved metadata/mastering
 
 In progress:
