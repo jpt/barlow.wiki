@@ -9,7 +9,7 @@ The following work is complete but needs to be merged in:
 - New, more legible numerals
 - ~New spacing (iKern)~ (completed and merged in 1.422 07/02/19)
 - ~New kerning (iKern)~ (completed and merged in 1.422 07/02/19)
-- Better Spanish legibility (partial - 1.422 07/02/19 -- /questiondown is in, new tilde is not)
+- Better Spanish legibility (partial - 1.422 07/02/19 -- /questiondown and /exclamdown are in, new tilde is not)
 - ~Better Norwegian legibility~ (completed and merged in 1.422 07/02/19)
 - Improved Windows support (partial - 1.422 07/02/19)
 - Generally improved metadata/mastering
