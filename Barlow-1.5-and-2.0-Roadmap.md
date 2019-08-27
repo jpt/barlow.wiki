@@ -8,28 +8,28 @@ The following work is complete but needs to be merged in:
 
 - New, more legible numerals
 - ~New spacing (iKern)~ (completed and merged in 1.422 07/02/19)
-- ~New kerning (iKern)~ (completed and merged in 1.422 07/02/19)
 - Better Spanish legibility (partial - 1.422 07/02/19 -- /questiondown and /exclamdown are in, new tilde is not)
 - ~Better Norwegian legibility~ (completed and merged in 1.422 07/02/19)
-- Improved Windows support (partial - 1.422 07/02/19)
-- Generally improved metadata/mastering
+- Improved Windows support (partial - 1.422 07/02/19 -- still some issues, see #54)
+- ~Generally improved metadata/mastering~ (merged in 1.422 07/02/19)
 
 In progress:
 
-- Improved contrast
-- Improved italic angle
+- Improved contrast (horizontals are a few units thinner at black)
+- Improved italic angle (from 7° to 9° -- may break SemiCondensed, though)
 - Minor glyph improvements to many others
 - Bitcoin glyph
 - Improved diacritic legibility
 
-Changes that I have made that are _ major gylph changes_, and will need consensus:
+Then there are changes that I have made that are _major gylph changes_, and will need some kind of consensus:
 
--   "a," "s," "S," "o" "O", "D," "G," "C," "Q," "E," "F," "M"
+- "a," "s," "g," "S," "o" "O", "D," "G," "C," "Q," "E," "F," "M"
+
 
 Before 1.5 can be truly complete, I need to address these issues:
 
 - Improve italics (some kinks)
-- Improve SemiCondensed (current working file with above improvement has kinks and other interpolation oddities)
+- Improve SemiCondensed (current working file with all improvements has kinks and other interpolation oddities)
 - Improve variable font
 
 I want to finish 1.5 by EOY 2019, hopefully sooner.
